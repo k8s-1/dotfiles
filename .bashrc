@@ -194,9 +194,9 @@ task-recap() {
 task-help() {
   cat <<'EOF'
 Always ask:
-- "Sure, what's the target date? That'll help me sequence it against what's already committed."
-- "Happy to take that on — what's the priority relative to [current item]? Should I pause that or can it wait?"
-- "I can fit this in, but something has to move — do you want to make that call, or should I?"
+- "Sure, what's the target date?"
+- "Happy to take that on, what's the priority relative to [current item]? Should I pause that or can it wait?"
+- "I can fit this in, but something has to move. Do you want to make that call, or should I?"
 
 task add "desc" [priority:H|M|L] [due:date]   add a task
 task list                                     list all tasks
@@ -215,3 +215,5 @@ if command -v terraform &>/dev/null; then
   complete -C terraform terraform tf
 fi
 export PATH="$HOME/.local/bin:$PATH"
+
+export PATH="${KREW_ROOT:-$HOME/.krew}/bin:$PATH"
