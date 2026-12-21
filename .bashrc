@@ -81,6 +81,8 @@ export PATH=$PATH:/usr/local/go/bin
 export PATH=$PATH:"$HOME"/go/bin
 export PATH=$PATH:"$HOME"/.cargo/bin
 export PATH="$HOME/.bun/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.krew/bin:$PATH"
 
 # ENV
 [ -f "$HOME/.config/sops/age/keys.txt" ] && export SOPS_AGE_KEY_FILE="$HOME/.config/sops/age/keys.txt"
@@ -207,13 +209,10 @@ task <id> done                                mark complete
 task <id> delete                              delete a task
 task <id> edit                                edit a task
 task calendar                                 calendar overview
-standup                                       done since yesterday + upcoming by due date
+task-recap                                    recap overview
 EOF
 }
 
 if command -v terraform &>/dev/null; then
   complete -C terraform terraform tf
 fi
-export PATH="$HOME/.local/bin:$PATH"
-
-export PATH="${KREW_ROOT:-$HOME/.krew}/bin:$PATH"
