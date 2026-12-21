@@ -17,6 +17,7 @@ return {
         "yamlls",
         "gopls",
         "eslint",
+        "pyright",
       },
     },
       dependencies = {
